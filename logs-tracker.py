@@ -5,7 +5,7 @@ import io
 import os
 
 # Path to your .log or .json file
-log_file_path = r"C:\Users\ashwi\OneDrive\Desktop\99905\99905.log"
+log_file_path = r"C:\Users\ashwi\OneDrive\Desktop\kreetis 1.9k\102194.json"
 
 def plot_trading_assistant_log(path):
     # 1. Load the JSON content
